@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.67",
+      "date": "2026-11-28",
+      "notes": [
+        "Sets PvP por clase: a los 600, 900, 1200 y 1800 frags ganás armadura, casco, escudo y arma de tu clase, ligados al personaje.",
+        "Con el set completo tu personaje luce un aura propia de su clase.",
+        "Facciones visibles y consola al cliquear un personaje: Frags, Muertes, Spree y Asistencias."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.66",
       "date": "2026-11-27",
       "notes": [
