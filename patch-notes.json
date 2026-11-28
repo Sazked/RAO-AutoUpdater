@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.68",
+      "date": "2026-11-28",
+      "notes": [
+        "Nuevos comandos de GM para los sets de clase: /darset, /darpieza, /sacarset y /sacarpieza."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.67",
       "date": "2026-11-28",
       "notes": [
