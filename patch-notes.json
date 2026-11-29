@@ -1,6 +1,22 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.69",
+      "date": "2026-11-29",
+      "notes": [
+        "Nueva modalidad Captura la Bandera en el mapa 848: Sagrada Orden contra Fuerzas del Caos. Tomá la bandera enemiga y llevala a tu base.",
+        "El que lleva la bandera la muestra en la espalda, a tamaño real y con borde dorado, aunque esté invisible. Si muere, la bandera queda en el piso.",
+        "Las rondas de la rotación duran 15 minutos y pasan por los mapas 848, 847, 190, 410 y 748.",
+        "La runa no se puede usar en los mapas de evento ni en las arenas.",
+        "Al volver a entrar al juego aparecés en tu hogar.",
+        "Al clickear un TP ves a dónde lleva, y los TPs del 851 muestran el mapa y el modo de la ronda. El TP de Olivera ya no demora.",
+        "Los hechizos con objetivo, como Inmovilizar, entran solo si clickeás sobre el personaje o al lado.",
+        "Remover parálisis solo se puede tirar sobre alguien paralizado o inmovilizado.",
+        "Los miembros del staff no reciben daño.",
+        "Ya no aparece el aviso «entró al mapa» en la consola."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.68",
       "date": "2026-11-28",
       "notes": [
