@@ -1,6 +1,22 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.70",
+      "date": "2026-11-30",
+      "notes": [
+        "Nueva modalidad Punto caliente en los mapas 190, 410 y 748: cargá la zona hasta el 100 % y tu facción suma puntos mientras la tenga.",
+        "Nueva Captura de fuerte en los mismos mapas: si en la zona hay solo gente de tu facción, suman 1 punto por segundo. Si entra un rival, se pausa.",
+        "Marcador en vivo arriba a la izquierda y carteles cuando una facción toma la zona. Los carteles se pueden apagar en Opciones.",
+        "FFA entre renegados en los mapas 190 y 748: todos contra todos y sin grupos. Al final se anuncia el top 3 de kills.",
+        "Rachas de kills con voz a los 3, 5, 7 y 10 kills seguidos.",
+        "Los hechizos se ven mucho mejor: brillo, luz de su color sobre el piso y los personajes, chispas y onda expansiva en los golpes fuertes. La calidad se elige en Opciones.",
+        "Remover parálisis, Celeridad, Fuerza, Golpe certero y Silencio ahora tienen efecto visual.",
+        "Al teletransportarte, entrar o salir del juego, tu personaje aparece y desaparece con un efecto de luz.",
+        "Quien recibe un hechizo destella en blanco, o verdoso si es una cura.",
+        "La barra de macros se puede minimizar."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.69",
       "date": "2026-11-29",
       "notes": [
