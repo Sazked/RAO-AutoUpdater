@@ -1,6 +1,14 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.71",
+      "date": "2026-11-30",
+      "notes": [
+        "Ráfaga ígnea vuelve a su gráfico original, ahora con un brillo suave color fuego.",
+        "Curar heridas críticas tiene un efecto nuevo: anillos con cruces de curación y un brillo celeste verdoso."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.70",
       "date": "2026-11-30",
       "notes": [
