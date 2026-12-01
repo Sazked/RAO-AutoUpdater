@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.74",
+      "date": "2026-12-01",
+      "notes": [
+        "¡Nuevas clases! Ya podés crear un Guerrero o un Cazador. Son clases sin maná: el Guerrero pelea con habilidades que gastan energía y vida, y el Cazador con arco y flechas.",
+        "El Guerrero suma habilidades nuevas, como Último Aliento para sacarte la parálisis y Aullido Atronador, un grito que paraliza un instante a los que tenés pegados.",
+        "La pantalla de creación muestra las 11 clases."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.73",
       "date": "2026-12-01",
       "notes": [
