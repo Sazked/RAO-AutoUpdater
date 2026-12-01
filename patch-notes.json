@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.75",
+      "date": "2026-12-01",
+      "notes": [
+        "Se redujo el intervalo para volver a potear después de cada acción."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.74",
       "date": "2026-12-01",
       "notes": [
