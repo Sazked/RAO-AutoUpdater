@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.78",
+      "date": "2026-12-02",
+      "notes": [
+        "Olivera: los portales de Arenas, Battle Server y Casino tienen un pozo violeta con niebla en movimiento. Con solo pisar lo violeta ya te teletransporta.",
+        "Arenas PvP: rocas nuevas en los bordes y muro doble en las salas 1v1.",
+        "Meditación: podés seguir meditando con la maná llena y la partícula se ve delante del personaje.",
+        "Mejoras: las partículas quietas no se mueven al equipar ni al entrar a un mapa, hay íconos nuevos de talentos y los nicks se ocultan con la O."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.77",
       "date": "2026-12-02",
       "notes": [
