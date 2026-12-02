@@ -1,6 +1,19 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.77",
+      "date": "2026-12-02",
+      "notes": [
+        "¡Nueva ventana de Opciones! Ahora está ordenada en pestañas: Video, Partículas, Interfaz, Juego, Sonido, Teclas, Mouse y Macros, con el mismo estilo del resto del juego.",
+        "Partículas por tipo: podés apagar por separado las auras de equipo y sets, la meditación, los hechizos y las partículas del mapa (fuego, humo, cascadas y portales), o dejarlas quietas para que se vean sin animarse.",
+        "Ocultar nicks: con la tecla O mostrás u ocultás los nombres de los personajes. La podés cambiar en Opciones › Teclas.",
+        "«Restaurar sección» ahora te pide confirmación antes de volver una sección de Opciones a los valores de fábrica, así no perdés tus teclas por un clic de más.",
+        "Talentos: cada talento de las ramas Holy, Sacerdocio, Arena y Contrato tiene su ícono propio.",
+        "Olivera: el pozo tiene fuego violeta y hay tres portales nuevos con fuego violeta y carteles que te llevan a las Arenas, al Battle Server y al Casino.",
+        "Para el staff: chat privado entre GMs y nuevas herramientas de moderación."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.76",
       "date": "2026-12-02",
       "notes": [
