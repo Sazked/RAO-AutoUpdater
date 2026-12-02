@@ -1,6 +1,20 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.76",
+      "date": "2026-12-02",
+      "notes": [
+        "¡Llegan los Talentos! Se abren con la tecla N (la podés cambiar en Teclas). Tenés 12 puntos para repartir en una rama de tu clase; las ramas son excluyentes y cada punto acerca a tu personaje a una clase nueva, hasta transformarlo por completo con la rama llena.",
+        "Paladín: rama Furia (→ Berserker; usa su equipo salvo túnicas, arcos y báculos) o rama Holy (→ Monje: más vida, menos maná, nudillos, túnicas y sombreros, y su set del Asceta). Clérigo: rama Sacerdocio (→ Sacerdote). Guerrero: rama Arena (→ Gladiador, con nudillos). Cazador: rama Contrato (→ Mercenario, con arpones).",
+        "Berserker, Monje, Sacerdote, Gladiador y Mercenario ya no se eligen al crear el personaje: se consiguen con talentos. Cada clase nueva tiene su set propio, y sus hechizos y efectos nuevos (Monje y Sacerdote).",
+        "Cambiar talentos: fuera de combate (10 segundos sin pelear), no en duelos, arena, eventos, CTF, fuerte, FFA, comercio ni muerto. Resetear es gratis y se puede cada 10 minutos.",
+        "La ventana de Talentos compara tus stats antes y después de cada punto (en verde lo que cambia), y los objetos se pintan en rojo según la clase de tu rama: si no lo podés usar, se ve en rojo.",
+        "PvP: si la víctima no tiene escudo, los golpes físicos (armas, nudillos, flechas y armas arrojadizas) nunca fallan.",
+        "Poteo: 280 ms entre poción y poción. Después de pegar, cualquier poción espera 300 ms; después de tirar un hechizo, las rojas esperan 300 ms (las azules no). El auto-poteo usa la velocidad del servidor.",
+        "Gladiador y Bardo: la parálisis de los nudillos depende de la raza del objetivo."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.75",
       "date": "2026-12-01",
       "notes": [
