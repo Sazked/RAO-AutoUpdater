@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.81",
+      "date": "2026-12-03",
+      "notes": [
+        "Opciones: nueva casilla para apagar el ciclo de día y noche, y aviso cuando una tecla ya está asignada.",
+        "La tecla Usar ahora desequipa lo que tenés puesto.",
+        "Lanzar ya no cancela el hechizo si lo tocás dos veces.",
+        "Meditación FINAL con los colores de tu facción y sin el cuadradito rojo en las interfaces."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.80",
       "date": "2026-12-02",
       "notes": [
