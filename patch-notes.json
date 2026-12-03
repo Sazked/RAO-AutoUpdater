@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.79",
+      "date": "2026-12-02",
+      "notes": [
+        "Arco y arrojadizas: la mira funciona como en el AO clásico y no dispara sin querer.",
+        "Druida: al terminar la transformación se ve normal y con su arma, y camina sin tirones en las formas lentas.",
+        "Inventario, comercio y banco: en rojo todo lo que no podés equipar (género, nivel, newbie, facción).",
+        "Meditar se corta apenas caminás, y hay armaduras de facción nuevas."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.78",
       "date": "2026-12-02",
       "notes": [
