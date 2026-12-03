@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.80",
+      "date": "2026-12-02",
+      "notes": [
+        "Las auras de las armas, como la de la Espada Saramiana, ya no tapan al personaje cuando gira: el brillo queda siempre detrás."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.79",
       "date": "2026-12-02",
       "notes": [
