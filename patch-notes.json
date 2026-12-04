@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.86",
+      "date": "2026-12-04",
+      "notes": [
+        "Ahora podés elegir tu meditación desde Opciones › Mi meditación."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.85",
       "date": "2026-12-04",
       "notes": [
