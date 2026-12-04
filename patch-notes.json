@@ -1,6 +1,14 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.87",
+      "date": "2026-12-04",
+      "notes": [
+        "12 meditaciones nuevas para elegir: Llama real, Hoguera ancestral, Fuego vivo, Espiral prismática, Fuego y escarcha, Alba celeste, Crepúsculo, Ponzoña, Nieve carmesí, Oro y sombra, Cometas azules y Brasa dorada.",
+        "En Opciones › Mi meditación ahora ves una vista previa antes de elegir."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.86",
       "date": "2026-12-04",
       "notes": [
