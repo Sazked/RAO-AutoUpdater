@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.83",
+      "date": "2026-12-04",
+      "notes": [
+        "Las barras de vida y el nombre ya no tapan al personaje que está parado abajo tuyo."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.82",
       "date": "2026-12-03",
       "notes": [
