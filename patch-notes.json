@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.82",
+      "date": "2026-12-03",
+      "notes": [
+        "Nuevas meditaciones: la dorada clásica de AO y la plata con fuego.",
+        "En nivel 50 la barra de experiencia muestra «Nivel máximo».",
+        "Los NPC se ven bien al reaparecer."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.81",
       "date": "2026-12-03",
       "notes": [
