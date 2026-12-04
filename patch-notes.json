@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.85",
+      "date": "2026-12-04",
+      "notes": [
+        "Nuevas meditaciones de rulos de fuego en siete colores: rosa, roja, naranja, dorada, verde, celeste y violeta."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.84",
       "date": "2026-12-04",
       "notes": [
