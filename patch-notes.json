@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.84",
+      "date": "2026-12-04",
+      "notes": [
+        "Olivera renovada: ahora es una ciudad fortificada, con casas de piedra, patios de armas para las Arenas y el Battle Server y una plaza nueva con la fuente."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.83",
       "date": "2026-12-04",
       "notes": [
