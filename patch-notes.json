@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.89",
+      "date": "2026-12-04",
+      "notes": [
+        "Nueva ventana de Skins (tecla Y): cambiá cómo se ve tu arma sin cambiar sus stats. Primeras skins para la Sica, gratis.",
+        "«Mi meditación» ahora está en la ventana de Skins.",
+        "Mapa 871 renovado: plaza roja, arenas oscuras y 1v1 con una sola piedra."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.88",
       "date": "2026-12-04",
       "notes": [
