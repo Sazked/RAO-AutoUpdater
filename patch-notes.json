@@ -1,6 +1,14 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.90",
+      "date": "2026-12-05",
+      "notes": [
+        "Nueva solapa de Skins en el HUD: 103 skins gratis para los ítems de inicio de cada clase.",
+        "La meditación ahora se elige desde la solapa de Skins."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.89",
       "date": "2026-12-04",
       "notes": [
