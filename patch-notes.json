@@ -1,6 +1,14 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.88",
+      "date": "2026-12-04",
+      "notes": [
+        "Los hechizos ya no fallan cuando hacés clic sobre el cuerpo de un rival que está caminando.",
+        "Si cerrás el juego con la cruz, tu personaje sale del mundo en unos 30 segundos."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.87",
       "date": "2026-12-04",
       "notes": [
