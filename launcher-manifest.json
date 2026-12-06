@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.6",
-    "download_url":  "https://github.com/Sazked/RAO-AutoUpdater/releases/download/launcher-v1.0.6/RAO-Launcher.exe",
-    "sha256":  "bd1c4787a0c8ee2b060de52bea9bedb99acdae71625dbe952cd2fa823ffbf620",
+    "version":  "1.0.7",
+    "download_url":  "https://github.com/Sazked/RAO-AutoUpdater/releases/download/launcher-v1.0.7/RAO-Launcher.exe",
+    "sha256":  "66e472c3bb7ab007dd74ed549e9335cf6348af0a6e588a140b82ff4b792c9e85",
     "executable":  "RAO-Launcher.exe"
 }
