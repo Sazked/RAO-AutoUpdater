@@ -1,6 +1,18 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.91",
+      "date": "2026-12-06",
+      "notes": [
+        "Skins: la ventana ahora se acomoda a cada interfaz y usa todo el panel derecho, con el personaje más grande para ver mejor cada skin.",
+        "Skins: la ventana toma la textura y los colores de la interfaz que tengas elegida, para que se vea parte de ella.",
+        "Al abrir Skins, cada fila muestra la skin que tenés puesta.",
+        "El nick de los GM ya no cambia de color cuando atacan.",
+        "Los paneles de los GM para crear ítems y elegir partículas son nuevos: más lindos, con filtros y más fáciles de usar.",
+        "Launcher 1.0.7: se sacaron los sonidos de los botones."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.90",
       "date": "2026-12-05",
       "notes": [
