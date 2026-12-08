@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.92",
+      "date": "2026-12-07",
+      "notes": [
+        "Nueva interfaz «Nigromante»: elegila desde la pestaña de skins.",
+        "Las ventanas de GM toman el estilo de la interfaz que uses.",
+        "Las flechas ya no mueven al personaje: si querés usarlas, asignalas en Opciones › Teclas."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.91",
       "date": "2026-12-06",
       "notes": [
