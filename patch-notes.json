@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.93",
+      "date": "2026-12-08",
+      "notes": [
+        "Efectos de partículas actualizados",
+        "Sacar el aviso «Nicks: visibles/ocultos» de la consola",
+        "Skin Nigromante: la barra de energía ya no pisa el borde del marco",
+        "Grupos: buscador, solicitudes, reparto de experiencia y marca de grupo"
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.92",
       "date": "2026-12-07",
       "notes": [
