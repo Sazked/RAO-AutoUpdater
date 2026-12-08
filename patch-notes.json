@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.95",
+      "date": "2026-12-08",
+      "notes": [
+        "Golpe especial para el Guerrero: pega a 2 baldosas. Asignale una tecla en Opciones > Teclas (Combate).",
+        "Ya se puede usar Shift como tecla de golpe.",
+        "Volvieron las meditaciones que no se veían en skins.",
+        "Los sacos de oro ahora se pueden usar para obtener oro."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.94",
       "date": "2026-12-08",
       "notes": [
