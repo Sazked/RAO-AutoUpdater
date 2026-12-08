@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.94",
+      "date": "2026-12-08",
+      "notes": [
+        "Grupos: buscador, solicitudes, reparto de experiencia y marca de grupo.",
+        "Skin Nigromante: barras de vida, maná, energía y experiencia con puntas redondeadas, y pestañas que ya no tapan las calaveras.",
+        "Ya no aparece el aviso de nicks visibles u ocultos en la consola.",
+        "Los golpes dentro de una arena ya no se escuchan desde afuera."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.93",
       "date": "2026-12-08",
       "notes": [
