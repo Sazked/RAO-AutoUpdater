@@ -4,19 +4,16 @@
       "title": "Parche 0.1.0-prealpha.93",
       "date": "2026-12-08",
       "notes": [
-        "Efectos de partículas actualizados",
-        "Sacar el aviso «Nicks: visibles/ocultos» de la consola",
-        "Skin Nigromante: la barra de energía ya no pisa el borde del marco",
-        "Grupos: buscador, solicitudes, reparto de experiencia y marca de grupo"
+        "Efectos de partículas actualizados"
       ]
     },
     {
       "title": "Parche 0.1.0-prealpha.92",
       "date": "2026-12-07",
       "notes": [
-        "Nueva interfaz «Nigromante»: elegila desde la pestaña de skins.",
+        "Nueva interfaz Nigromante: elegila desde la pestaña de skins.",
         "Las ventanas de GM toman el estilo de la interfaz que uses.",
-        "Las flechas ya no mueven al personaje: si querés usarlas, asignalas en Opciones › Teclas."
+        "Las flechas ya no mueven al personaje: si querés usarlas, asignalas en Opciones > Teclas."
       ]
     },
     {
