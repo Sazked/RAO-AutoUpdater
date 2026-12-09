@@ -1,6 +1,14 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.96",
+      "date": "2026-12-09",
+      "notes": [
+        "102 skins nuevas gratis: Túnica de Clérigo, Yelmo, Nudillos de Plata, Arco de Cazador, Armadura de Asesino y más.",
+        "Herramientas nuevas para el staff: eventos con cuenta regresiva y arenas, y portales a cualquier ciudad."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.95",
       "date": "2026-12-08",
       "notes": [
