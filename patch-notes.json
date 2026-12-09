@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.97",
+      "date": "2026-12-09",
+      "notes": [
+        "Nueva arena de práctica contra bots: desde el botón PvP elegís 1v1 o 2v2 y la clase del rival, y practicás sin que cuente para tus estadísticas de PvP.",
+        "Al crear un personaje nuevo ya ves a los demás con su equipo y su facción desde el primer momento.",
+        "El buscador de grupos funciona apenas creás el personaje, sin reconectar.",
+        "La Corona del Terror ya no se ve como la Armadura de Asesino."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.96",
       "date": "2026-12-09",
       "notes": [
