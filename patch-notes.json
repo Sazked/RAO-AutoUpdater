@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.98",
+      "date": "2026-12-10",
+      "notes": [
+        "Arena: ahora podés entrar al 2v2 con tu grupo de 2 contra dos bots, y cada equipo arranca en una esquina.",
+        "Si caés en un duelo o en la arena, quedás como fantasma hasta que termine la pelea; ya no se puede salir en plena pelea (dura hasta 10 minutos).",
+        "El Monje nace con Nudillos de Plata, Gorro de Hechicería y Túnica de Nigromante."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.97",
       "date": "2026-12-09",
       "notes": [
