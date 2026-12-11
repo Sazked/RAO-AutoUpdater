@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.100",
+      "date": "2026-12-11",
+      "notes": [
+        "Arena: ahora podés pelear contra otros jugadores en 1v1 y 2v2, solo o con tu grupo. Es práctica: no perdés nada.",
+        "En la arena tu equipo se ve en verde y los rivales en rojo.",
+        "La ventana de arenas muestra cada clase con su personaje y te deja anotarte con tu grupo de dos.",
+        "En la arena no se puede usar equipo Sacro ni de set: se saca solo al entrar y vuelve al salir."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.99",
       "date": "2026-12-11",
       "notes": [
