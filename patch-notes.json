@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.99",
+      "date": "2026-12-11",
+      "notes": [
+        "Arena: en la cuenta regresiva, ahora de 3 segundos, nadie se puede mover hasta que arranca la pelea.",
+        "En el 2v2 de la arena, el Clérigo y el Sacerdote curan a su compañero cuando le queda poca vida.",
+        "Guerrero, Cazador, Mercenario y Gladiador solo pueden jugar 1v1 en la arena.",
+        "El Sacerdote nace con Túnica de Nigromante."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.98",
       "date": "2026-12-10",
       "notes": [
