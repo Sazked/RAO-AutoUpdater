@@ -1,6 +1,14 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.102",
+      "date": "2026-12-12",
+      "notes": [
+        "Pantalla de carga y login nuevos, con un dragón que te sigue con la mirada. Si preferís el login de antes, volvés con el botón «Pantalla clásica», abajo a la izquierda.",
+        "Llegan las Alas del Campeón, un premio estético para el campeón de Rhember."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.101",
       "date": "2026-12-12",
       "notes": [
