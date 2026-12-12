@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.101",
+      "date": "2026-12-12",
+      "notes": [
+        "Arena: los nicks se ven con el color de tu facción y ya no quedan verdes al salir.",
+        "Los demás jugadores ahora miran hacia donde caminan.",
+        "Arena contra bots: ya no repiten siempre el mismo recorrido y tardan más en sacarse la parálisis."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.100",
       "date": "2026-12-11",
       "notes": [
