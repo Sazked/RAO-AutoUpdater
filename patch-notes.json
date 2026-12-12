@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.103",
+      "date": "2026-12-12",
+      "notes": [
+        "Los demás jugadores ya no saltan ni vuelven para atrás cuando toman pociones, tiran hechizos o pegan."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.102",
       "date": "2026-12-12",
       "notes": [
