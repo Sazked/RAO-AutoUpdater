@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.104",
+      "date": "2026-12-12",
+      "notes": [
+        "La pantalla de carga se ve más clara y termina entrando por el ojo del dragón (un clic la saltea).",
+        "Login con el nombre del juego grande y animado.",
+        "Selección de personaje renovada, con la clase y el nivel de cada uno a la vista.",
+        "El nombre de cada personaje lleva el color de su facción."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.103",
       "date": "2026-12-12",
       "notes": [
