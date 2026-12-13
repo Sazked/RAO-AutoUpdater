@@ -13,6 +13,9 @@ param(
 
     [string]$Repository = 'Sazked/RAO-AutoUpdater',
 
+    # Solo para volver atras a proposito: publica un cliente sin Easy Anti-Cheat.
+    [switch]$SinProteccion,
+
     [switch]$Publish
 )
 
@@ -47,6 +50,27 @@ try {
     $entry = $zip.Entries | Where-Object { $_.FullName -eq $Executable } | Select-Object -First 1
     if ($null -eq $entry) {
         throw "The ZIP must contain '$Executable' at its root."
+    }
+
+    # Las mismas piezas que el launcher exige para abrir el juego protegido.
+    if (-not $SinProteccion) {
+        $required = @(
+            'start_protected_game.exe',
+            'EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe',
+            'EasyAntiCheat/Settings.json',
+            'EasyAntiCheat/Certificates/base.bin',
+            'EasyAntiCheat/Certificates/base.cer',
+            'eos/bin/windows/EOSSDK-Win64-Shipping.dll',
+            'eos/bin/windows/libeosg.windows.template_release.x86_64.dll',
+            'xaudio2_9redist.dll'
+        )
+        $missing = @($required | Where-Object {
+            $name = $_
+            -not ($zip.Entries | Where-Object { $_.FullName -eq $name -and $_.Length -gt 0 })
+        })
+        if ($missing.Count -gt 0) {
+            throw "El zip no tiene la proteccion de Easy Anti-Cheat. Falta: $($missing -join ', '). No se publico nada. Para volver atras a proposito, usa -SinProteccion."
+        }
     }
 }
 finally {
