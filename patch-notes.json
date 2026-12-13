@@ -1,6 +1,20 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.105",
+      "date": "2026-12-13",
+      "notes": [
+        "Sumamos Easy Anti-Cheat, una protección contra trampas. Es obligatoria para jugar.",
+        "La primera vez, Windows te pide permiso para instalarla: aceptalo. Es una sola vez.",
+        "Entrá siempre desde el launcher de RhemberAO.",
+        "Arena: cuenta regresiva 3-2-1 antes de cada pelea y menos carteles en pantalla.",
+        "Arena contra jugadores: quien se desconecta durante la cuenta regresiva recibe su castigo.",
+        "La selección de personaje también respeta la «Pantalla clásica».",
+        "La consola ya no se llena con «casilla ocupada» y «personaje paralizado».",
+        "Corregimos las descripciones de varios hechizos para que digan el daño real."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.104",
       "date": "2026-12-12",
       "notes": [
