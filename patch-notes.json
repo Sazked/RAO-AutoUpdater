@@ -1,6 +1,17 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.106",
+      "date": "2026-12-13",
+      "notes": [
+        "En grupo, ahora ves la vida, el maná y la energía de tus compañeros debajo de cada personaje.",
+        "Crear cuenta y crear personaje tienen el nuevo estilo violeta. En «Elegí tu raza» ya se ven todas las razas enteras.",
+        "Escribir en el chat ya no abre ventanas ni toma pociones al mandar el mensaje.",
+        "La runa de teletransportación ya se puede usar en el mapa 865.",
+        "Corregimos errores que podían hacer caer el servidor."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.105",
       "date": "2026-12-13",
       "notes": [
