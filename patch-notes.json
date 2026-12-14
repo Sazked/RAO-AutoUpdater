@@ -1,6 +1,16 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.107",
+      "date": "2026-12-14",
+      "notes": [
+        "300 estilos para las barras de tu personaje: Opciones > Interfaz > «Cambiar…». La mitad tiene movimiento, y pueden ir arriba o abajo del nombre.",
+        "Los bots de la arena ahora tienen más dificultades, y las peleas son al mejor de 3.",
+        "Los duelos duran como máximo 10 minutos. Si se acaba el tiempo, gana el lado con menos caídos; si están iguales, es empate y se devuelve la apuesta.",
+        "El juego rinde más cuando hay muchas barras en pantalla, y corregimos la pantalla de crear personaje, que se veía desacomodada."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.106",
       "date": "2026-12-13",
       "notes": [
