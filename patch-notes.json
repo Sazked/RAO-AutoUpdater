@@ -1,6 +1,14 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.108",
+      "date": "2026-12-15",
+      "notes": [
+        "75 skins nuevas y gratis: 64 de armaduras y 11 de gorros. Hay para Placas Roja, Asesino, Dragón, Druida, Clérigo, Nigromante, Hechicería y más.",
+        "La ventana de skins carga bien los íconos aunque recorras muchas."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.107",
       "date": "2026-12-14",
       "notes": [
