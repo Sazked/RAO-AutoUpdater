@@ -1,6 +1,13 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.109",
+      "date": "2026-12-17",
+      "notes": [
+        "Estrenamos logo: un dragón nuevo en la pantalla de carga, en el launcher y en el ícono del juego."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.108",
       "date": "2026-12-15",
       "notes": [
