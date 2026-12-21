@@ -1,0 +1,6 @@
+{
+  "servers": [
+    {"id": "pvp", "game": "pvp", "name": "Rhember AO PVP", "address": "23.175.40.125:7666", "visible": true},
+    {"id": "rpg", "game": "rpg", "name": "Rhember AO RPG", "address": "23.175.40.158:7666", "visible": true}
+  ]
+}

@@ -26,6 +26,21 @@
     "executable": {
       "type": "string",
       "pattern": "^[^/\\\\]+$"
+    },
+    "blocks_url": {
+      "description": "Opcional. Índice (.blocks, de rao-canal) para bajar solo las partes del zip que cambiaron. Los launchers hasta 1.0.10 lo ignoran.",
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "blocks_sha256": {
+      "description": "Opcional. SHA-256 del índice de blocks_url.",
+      "type": "string",
+      "pattern": "^[A-Fa-f0-9]{64}$"
     }
+  },
+  "dependentRequired": {
+    "blocks_url": ["blocks_sha256"],
+    "blocks_sha256": ["blocks_url"]
   }
 }
