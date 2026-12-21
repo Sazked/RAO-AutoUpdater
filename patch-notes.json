@@ -1,6 +1,15 @@
 {
   "patches": [
     {
+      "title": "Parche 0.1.0-prealpha.111",
+      "date": "2026-12-21",
+      "notes": [
+        "Ahora hay dos juegos en el mismo cliente: elegí PvP o RPG en la pantalla de entrada.",
+        "El RPG es un mundo aparte, con su propia cuenta y sus propios personajes. Por ahora entran solo invitados.",
+        "El PvP se juega igual que siempre."
+      ]
+    },
+    {
       "title": "Parche 0.1.0-prealpha.108",
       "date": "2026-12-15",
       "notes": [
