@@ -1,6 +1,8 @@
 {
-    "version":  "0.1.0-prealpha.110",
-    "download_url":  "https://github.com/Sazked/RAO-AutoUpdater/releases/download/v0.1.0-prealpha.110/RAO-Client-0.1.0-prealpha.110-windows-x86_64.zip",
-    "sha256":  "5b3b7378b51325af7053cbb3d3a85d64b1a4e5bed9b569fb0bfaca4432aa3a85",
-    "executable":  "rao-client.exe"
+    "version":  "0.1.0-prealpha.111",
+    "download_url":  "https://github.com/Sazked/RAO-AutoUpdater/releases/download/v0.1.0-prealpha.111/RAO-Client-0.1.0-prealpha.111-windows-x86_64.zip",
+    "sha256":  "f4b23e7db8480aee1d64c700475d07b26f81ad567fc18069837f6457911b82d8",
+    "executable":  "rao-client.exe",
+    "blocks_url":  "https://github.com/Sazked/RAO-AutoUpdater/releases/download/v0.1.0-prealpha.111/RAO-Client-0.1.0-prealpha.111-windows-x86_64.zip.blocks",
+    "blocks_sha256":  "520492ee25cb25178b3c3645cde0e9d2d22670402e0177a9018bbb886bdb2cf7"
 }
